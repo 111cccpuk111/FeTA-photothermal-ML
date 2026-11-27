@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use this dataset or code, please cite the associated manuscript."
 title: "Open data and code: two-tier machine learning for Fe-TA photothermal systems"
 abstract: >-
@@ -10,8 +10,9 @@ authors:
   - name: "The Authors"          # <-- replace with your name / initials
 version: 1.0.0
 date-released: "2026-11-27"
+doi: "10.5281/zenodo.24587996"
 license: MIT
-repository-code: "https://github.com/USERNAME/FeTA-photothermal-ML"   # <-- replace USERNAME
+repository-code: "https://github.com/111cccpuk111/FeTA-photothermal-ML"   # <-- replace USERNAME
 keywords:
   - machine learning
   - photothermal

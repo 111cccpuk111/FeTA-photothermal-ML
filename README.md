@@ -1,3 +1,4 @@
+﻿[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24587996.svg)](https://doi.org/10.5281/zenodo.24587996)
 # Open data and code — machine learning analysis of Fe–TA photothermal systems
 
 This archive contains the curated datasets, the derived result tables and the
@@ -124,7 +125,11 @@ and Matplotlib. Exact versions are listed in `code/requirements.txt`.
 
 ## How to cite
 
-If you use these data or code, please cite the associated manuscript.
+If you use these data or code, please cite the archived release:
+
+> DOI: [10.5281/zenodo.24587996](https://doi.org/10.5281/zenodo.24587996)
+
+and the associated manuscript.
 
 ---
 

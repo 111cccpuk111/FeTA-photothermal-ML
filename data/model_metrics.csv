@@ -1,0 +1,7 @@
+﻿model,external_R2,external_RMSE,external_MAE,cv_R2
+Ridge,-1.524,19.43,12.87,-4.223
+RandomForest,0.44,9.15,6.57,0.639
+ExtraTrees,0.356,9.82,6.96,0.613
+GPR,0.398,9.49,6.73,0.551
+XGBoost,0.609,7.65,5.41,0.635
+CatBoost,0.54,8.29,5.76,0.637

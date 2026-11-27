@@ -1,0 +1,2 @@
+﻿metal_ligand_ratio,total_concentration_mM,c_Fe_mM,c_TA_mM,power_density_W_cm2,time_min,ph,ambient_temp_C,predicted_deltaT_C,predicted_sigma_C,ci90_low_C,ci90_high_C
+2.12,43.4,29.49,13.91,2.0,10.0,7.0,25.0,47.59,5.2,39.0,56.2

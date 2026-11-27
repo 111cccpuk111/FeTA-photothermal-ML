@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the associated manuscript."
+title: "Open data and code: two-tier machine learning for Fe-TA photothermal systems"
+abstract: >-
+  Curated literature dataset, derived result tables and Python code reproducing
+  the two-tier machine-learning analysis of Fe-TA photothermal systems: a general
+  model trained on 476 literature records and an experimental model trained on
+  168 Fe-TA measurements.
+authors:
+  - name: "The Authors"          # <-- replace with your name / initials
+version: 1.0.0
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/USERNAME/FeTA-photothermal-ML"   # <-- replace USERNAME
+keywords:
+  - machine learning
+  - photothermal
+  - Fe-TA
+  - metal-phenolic network
+  - Gaussian process regression
+  - XGBoost

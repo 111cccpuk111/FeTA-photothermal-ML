@@ -1,0 +1,7 @@
+﻿feature,train_min,train_max,local_min,local_max
+metal_ligand_ratio,0.0,220.0,0.0015,338.0
+total_concentration_mM,0.0,222.6,0.0107,700.0
+ph,5.0,9.0,3.0,10.0
+power_density,0.025,3.17,0.038,4.26
+time_min,0.5,60.0,1.0,80.0
+ambient_temp,12.4,29.9,18.0,37.0
